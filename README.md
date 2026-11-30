@@ -1,1 +1,1 @@
-# caiso-lmp-forcaste
+# caiso-lmp-forecast
